@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DreamHomes — Real Estate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">DreamHomes</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h2>Find the perfect home</h2>
+        <p>Explore curated properties near you.</p>
+        <button id="view-listings">View Listings</button>
+      </div>
+    </section>
+
+    <section id="controls" class="controls container">
+      <input id="search" placeholder="Search by city or title..." />
+      <select id="filter-city">
+        <option value="">All cities</option>
+      </select>
+      <select id="filter-type">
+        <option value="">All types</option>
+        <option value="Apartment">Apartment</option>
+        <option value="Villa">Villa</option>
+        <option value="Farmhouse">Farmhouse</option>
+      </select>
+      <input id="max-price" type="number" placeholder="Max price (₹)" />
+      <button id="clear-filters">Clear</button>
+    </section>
+
+    <section id="listings" class="listings container">
+      <h1>WELCOME TO DREAMHOME</h1>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="modal-close">Close</button>
+      <div id="modal-body" class="modal-body-scroll"></div>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DreamHomes. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
